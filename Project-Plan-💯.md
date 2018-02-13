@@ -3,7 +3,7 @@ The development of the web environment is made up of three iterations.
 ## First Iteration
 
 * Django project setup
-* Frontpage frontend
+* Frontpage front-end
 * User registration and log in (integrate with github etc)
 * Challenge view mock-up
 * About page text
