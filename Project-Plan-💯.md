@@ -25,4 +25,4 @@ The development of the web environment is made up of three iterations.
 * Statistics page
 * Admin panel - easily add new challenges
 * Additional manuals (helpful info)
-* Multiplayer
+* Multiplayer*
