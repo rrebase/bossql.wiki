@@ -29,9 +29,7 @@ The development of the web environment is made up of three iterations.
 
 ## Roles
 
-Magnus - back, sql (security)
-
-Ragnar - front, database (django models)
-
-Mikk - front, testing
+* Magnus - back, sql (security)
+* Ragnar - front, database (django models)
+* Mikk - front, testing
 
