@@ -1,5 +1,3 @@
-# Project Plan
-
 The development of the web environment is made up of three iterations.
 
 ## First Iteration
