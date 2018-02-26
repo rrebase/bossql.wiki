@@ -37,3 +37,7 @@
 * Respect people - Motivation and respect gives a significant advantage.
 
 * Optimize the whole - Attention must be payed to the bigger picture and not only to the small pieces. The system must be clear in all layers.
+
+## Project status
+
+Making good progress with issues which have a deadline set for I iteration.
