@@ -20,11 +20,11 @@
 
 ## Contributors
 
-* mikk125 -
+* mikk125 - Frontend of challenge view. Syntax highlighting of SQL queries. Tests for register and log in views.
 
-* TeeKivi - 
+* TeeKivi - Proof of concept of initial simple functional SQL queries.
 
-* rrebase - 
+* rrebase - Initial frontend of landing page, tutorials, profile view. Functional views of register, log in and stats.
 
 ## Principles of Lean Software Development we follow
 
