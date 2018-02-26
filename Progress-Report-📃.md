@@ -1,4 +1,4 @@
-## User stories of I iteration
+## User stories and issues of I iteration
 
 * **Project Initial setup** (rrebase) - As a power user, I can start working on the project from the base django project structure.
 
