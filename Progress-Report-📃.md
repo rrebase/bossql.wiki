@@ -25,3 +25,15 @@
 * TeeKivi - 
 
 * rrebase - 
+
+## Principles of Lean Software Development we follow
+
+* Eliminate waste - Reduce waste by not implementing unrequired features and operate in a way that reflects the work you are going to accomplish.
+
+* Build in quality - Work in a way that everything is validated. Do not push broken code into git. Master branch should always be production ready clean code.
+
+* Deliver quickly - Organise well in the team to effectively produce quick results. Determine what can be accomplished and deliver shippable solutions.
+
+* Respect people - Motivation and respect gives a significant advantage.
+
+* Optimize the whole - Attention must be payed to the bigger picture and not only to the small pieces. The system must be clear in all layers.
