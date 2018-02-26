@@ -17,3 +17,11 @@
 * **Register and log in system** (rrebase - 4h [I iteration]) - As a user, I can register an account with a username, an email and a password. As a user, I can log into an account using a username or an email and a password.
 
 * **About page text** (<1h [I iteration]) - As a user, I can view the about page.
+
+## Contributors
+
+* mikk125 -
+
+* TeeKivi - 
+
+* rrebase - 
