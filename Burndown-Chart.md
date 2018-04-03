@@ -1,1 +1,1 @@
-gg
+![Burn down chart](https://i.imgur.com/E12pTxm.png)
