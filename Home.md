@@ -1,6 +1,6 @@
 Welcome to the bossql wiki!
 
-![Burn down chart](https://i.imgur.com/E12pTxm.png)
+[Burn down chart](https://github.com/rrebase/bossql/wiki/Burndown-Chart-%F0%9F%94%A5)
 
 [Project Plan](https://github.com/rrebase/bossql/wiki/Project-Plan-%F0%9F%92%AF)
 
