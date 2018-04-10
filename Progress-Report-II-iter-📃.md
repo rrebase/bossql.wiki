@@ -29,6 +29,11 @@
 - Meaningful git commit messages
 - Fulfilled most of our II iteration goals
 
+## What problems did we have?
+
+- Communcation issues about meetup location
+- Development time should be distributed more evenly across the iteration period
+
 
 ## Burndown chart
 
