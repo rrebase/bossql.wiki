@@ -31,7 +31,7 @@
 
 ## What problems did we have?
 
-- Communcation issues about meetup location
+- Communcation issues about meeting location
 - Development time should be distributed more evenly across the iteration period
 
 
