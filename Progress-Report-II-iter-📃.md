@@ -34,6 +34,13 @@
 - Communcation issues about meeting location
 - Development time should be distributed more evenly across the iteration period
 
+## Contributors
+
+mikk125 - Selenium UI tests and backend tests, writing tutorials
+
+TeeKivi - SQL security, challenges into topics, easier challenge creation, saving attempts
+
+rrebase - Profile view settings and feedback, improve challenge detail frontend
 
 ## Burndown chart
 
