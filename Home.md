@@ -1,9 +1,11 @@
 Welcome to the bossql wiki!
 
-[Burndown chart](https://github.com/rrebase/bossql/wiki/Burndown-Chart-%F0%9F%94%A5)
+- [Burndown Chart](https://github.com/rrebase/bossql/wiki/Burndown-Chart-%F0%9F%94%A5)
 
-[Project Plan](https://github.com/rrebase/bossql/wiki/Project-Plan-%F0%9F%92%AF)
+- [Project Plan](https://github.com/rrebase/bossql/wiki/Project-Plan-%F0%9F%92%AF)
 
-[Progress Report](https://github.com/rrebase/bossql/wiki/Progress-Report-%F0%9F%93%83)
+- [Progress Report](https://github.com/rrebase/bossql/wiki/Progress-Report-%F0%9F%93%83)
 
-[I iteration retrospective](https://github.com/rrebase/bossql/wiki/I-iteration-retrospective-%F0%9F%93%BB)
+- [I iteration retrospective](https://github.com/rrebase/bossql/wiki/I-iteration-retrospective-%F0%9F%93%BB)
+
+- [Security Report](https://github.com/rrebase/bossql/wiki/Security-Report-%F0%9F%91%AE)
