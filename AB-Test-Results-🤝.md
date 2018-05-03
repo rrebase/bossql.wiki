@@ -4,12 +4,12 @@ We will do proper A/B Testing once we officialy go public and have userbase that
 #### User sign up
 We will serve different versions by user-agent.
 - Users who visit our page with Chrome will be served version A.
-- Users who visit our page with any other browser will be server version B.
+- Users who visit our page with any other browser will be served version B.
 
 Version A will have a very intrusive pop up advising users to sign up by warning that their progress will not be saved.
 Version B will have a subtle alert showing users a warning that by not signing up any progress will be lost.
 
-We will measure (metric for success):
+We will measure (also metric for success):
 - Engagement - which variant resulted in more sign ups
 - Average session duration
 
@@ -21,7 +21,7 @@ Again we will serve different versions by user-agent.
 Version A will have less topics, but the topics will include more challenges.
 Version B will have more topics, but the topics will include less challenges.
 
-We will measure (metric for success):
+We will measure (also metric for success):
 - Challenges solved - which variant resulted in more challenges solved
 
 ## Current method
