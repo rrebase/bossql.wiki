@@ -27,8 +27,8 @@
 
 ## Contributors
 
-mikk125 - Wrote challenges for each topic, implemented scoring system for challenges
+mikk125 - Wrote challenges for each topic, made source tables shareable between topics, implemented scoring system for challenges
 
-TeeKivi - Made challenges admin easier by displaying source tables, reviewed pull requests
+TeeKivi - Made challenges admin easier by displaying source tables, made challenges system more reliable and more secure, reviewed pull requests
 
-rrebase - Improved challenges index, made site more SEO friendly, added Google Analytics 
+rrebase - Improved challenges index, made site more SEO friendly, added Google Analytics, improved the aesthetics of the site, fixed some bugs related to login
